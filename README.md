@@ -155,7 +155,6 @@ Some repos are private because they're under review or tied to internship work.
 ## Right now
 
 - Taking "Moved but Not Steered" to submission
-- Scaling the VLM project to main-track quality
 - Grinding DSA in C++
 
 ---
