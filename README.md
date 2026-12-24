@@ -24,7 +24,6 @@ I work on representation engineering and activation steering in LLMs, and build 
 
 <p align="center">
   <img src="https://img.shields.io/badge/IIT%20Kharagpur-Dual%20Degree-0A66C2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NeurIPS-2026-8A2BE2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Codeforces-Pupil-77FF77?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Open%20to-Research%20%7C%20ML%20%7C%20SDE-success?style=for-the-badge"/>
 </p>
@@ -46,12 +45,12 @@ Real implementations over polished notebooks, always.
 ## Research
 
 **How Universal Are Concept Directions?**
-NeurIPS 2026 (main conference) • poster at WiML @ NeurIPS 2026
+Poster abstract accepted at WiML @ NeurIPS 2026, coauthored with Aaryana Datta
 
 Representation Engineering assumes a concept like honesty or refusal lives along one direction in activation space that you can read off and steer with. We test how far that holds. We extract concept directions across model families and sizes and compare them, then check whether they stay consistent between a base model and its RLHF-tuned version. Some concepts transfer cleanly. Others fragment after RLHF into several weaker directions, which breaks steering methods that assume a single vector. This grew out of an earlier reproducibility study of RepE universality that I did for BlackboxNLP.
 
 **Ongoing**
-- Refusal directions in diffusion LMs: carrying refusal steering over from autoregressive models to diffusion LMs (shown at a NeurIPS workshop)
+- Refusal directions in diffusion LMs: carrying refusal steering over from autoregressive models to diffusion LMs (separate sole-author manuscript)
 - Moved but Not Steered: steering can shift activations without changing behaviour, and a judge-based metric that tells the two apart
 - What VLMs know but don't say: information decodable from activations that never shows up in the output
 - Whether LLMs can catch their own fabricated citations
@@ -137,7 +136,6 @@ Some repos are private because they're under review or tied to internship work.
 
 ## Achievements
 
-- First-author paper at NeurIPS 2026
 - Second Runners-up, Sarvam hackathon (Sarvam Campus 2026)
 - National Finalist, McKinsey Consularium
 - Codeforces Pupil, 400+ DSA problems solved
